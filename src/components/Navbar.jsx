@@ -52,6 +52,11 @@ const Navbar = () => {
                 </Link>
               </li>
               <li className="nav-item">
+                <Link className="nav-link" to="/form">
+                  Form
+                </Link>
+              </li>
+              <li className="nav-item">
                 <Link className="nav-link contact-me" to="/contact">
                   <button className="contact-btn">Contact Me</button>
                 </Link>

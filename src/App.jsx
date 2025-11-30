@@ -10,6 +10,7 @@ import Portfolio from "./components/Portfolio";
 import Achievements from "./components/Achievements/Achievements";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
+import Form from "./components/Form.jsx";
 
 function App() {
   const location = useLocation();
@@ -32,6 +33,7 @@ function App() {
         <Route path="/portfolio" element={<Portfolio />} />
         <Route path="/achievements" element={<Achievements />} />
         <Route path="/contact" element={<Contact />} />
+        <Route path="/form " element={<Form />} />
       </Routes>
       <Footer personalInfo={personalInfo} />
     </>
